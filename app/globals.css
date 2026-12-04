@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FDF6FE;
+  --wash: #F7E3FE;
+  --petal: #E0C3FB;
+  --rose: #7E61A3;
+  --plum: #71588F;
+  --plum-deep: #5A4574;
+  --leaf: #95907C;
+  --leaf-soft: #C9CDBE;
+  --berry: #272334;
+  --ink-muted: #6E6578;
+  --white: #FFFFFF;
+
+  --grad-hero: radial-gradient(ellipse at 80% 35%, #F7E3FE 0%, #FDF6FE 60%);
+  --grad-section: linear-gradient(180deg, #FDF6FE 0%, #F7E3FE 100%);
+  --grad-button: linear-gradient(135deg, #7E61A3 0%, #71588F 60%, #5A4574 100%);
+  --grad-dark: linear-gradient(180deg, #3A3150 0%, #272334 100%);
+
+  --shadow-soft: 0 10px 40px -12px rgba(113, 88, 143, 0.25);
+  --shadow-card: 0 4px 24px -6px rgba(113, 88, 143, 0.18);
+  --radius-pill: 999px;
+  --radius-card: 20px;
+}
+
+@theme inline {
+  --color-porcelain: var(--bg);
+  --color-mist: var(--wash);
+  --color-petal: var(--petal);
+  --color-rose: var(--rose);
+  --color-plum: var(--plum);
+  --color-plum-deep: var(--plum-deep);
+  --color-sage: var(--leaf);
+  --color-sage-soft: var(--leaf-soft);
+  --color-berry: var(--berry);
+  --color-lilac: var(--ink-muted);
+
+  --font-display: var(--font-display), serif;
+  --font-body: var(--font-body), serif;
+  --font-sans: var(--font-sans), sans-serif;
+  --font-arabic: var(--font-arabic), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--berry);
+}
